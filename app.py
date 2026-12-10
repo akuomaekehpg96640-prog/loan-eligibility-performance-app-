@@ -6,8 +6,8 @@ from pathlib import Path
 
 # Page configuration
 st.set_page_config(
-    page_title="Loan Eligibility Predictor",
-    page_icon="🪙",
+    page_title="Loan Eligibility assessment",
+    page_icon="📉",
     layout="centered"
 )
 
@@ -27,7 +27,7 @@ except Exception as error:
     st.stop()
 
 # Application heading
-st.title("🏦 Bank Loan Eligibility System")
+st.title("📊 Loan Eligibility assessment System")
 
 st.write(
     "Enter the applicant's information below to predict "
@@ -35,8 +35,8 @@ st.write(
 )
 
 st.info(
-    "This system predicts historical loan approval patterns "
-    "from its training dataset. Note: It does not establish whether "
+    "This system assess an applicant based historical data"
+    "learned from its training dataset. Note: It does not establish whether "
     "a borrower will repay a loan or default."
 )
 
@@ -141,13 +141,13 @@ if submitted:
     if prediction == "Y":
         st.success("Predicted Outcome: Loan Approved")
         st.write(
-            "The model predicts an approval outcome "
+            "This loan is approved"
             "based on patterns in the historical dataset."
         )
     else:
         st.error("Predicted Outcome: Loan Not Approved")
         st.write(
-            "The model predicts a rejection outcome "
+            "This loan was not approved"
             "based on patterns in the historical dataset."
         )
 
@@ -158,5 +158,5 @@ if submitted:
 
 # Footer
 st.divider()
-st.caption("Developed as a Tech4Youth Machine Learning Capstone Project.")
+st.caption("Developed as a Machine Learning Capstone Project.")
   
